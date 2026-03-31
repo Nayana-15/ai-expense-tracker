@@ -1,0 +1,16 @@
+id,date,category,amount,description
+1,2025-03-01,Food,850,Groceries at BigBasket
+2,2025-03-02,Transport,200,Uber to office
+3,2025-03-03,Food,450,Zomato dinner
+4,2025-03-05,Entertainment,1200,Netflix + Spotify subscription
+5,2025-03-07,Food,600,Weekend lunch
+6,2025-03-10,Shopping,3200,New shoes
+7,2025-03-12,Transport,350,Ola rides
+8,2025-03-14,Health,800,Pharmacy
+9,2025-03-16,Food,900,Restaurant dinner
+10,2025-03-18,Utilities,1500,Electricity bill
+11,2025-03-20,Food,500,Lunch with colleagues
+12,2025-03-22,Shopping,2100,Clothes
+13,2025-03-24,Transport,400,Petrol
+14,2025-03-26,Entertainment,600,Movie tickets
+15,2025-03-28,Food,750,Weekly groceries
